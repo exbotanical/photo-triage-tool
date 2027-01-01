@@ -1,0 +1,50 @@
+[package]
+name = "photo-triage-tool"
+version = "0.1.0"
+edition = "2024"
+rust-version = "1.99"
+description = "Organizes a folder of photos and videos into a deduplicated, dated, tagged library, with a review page, and stages it for upload"
+license-file = "LICENSE"
+repository = "https://github.com/exbotanical/photo-triage-tool"
+
+[dependencies]
+axum = "0.8.9"
+candle-core = "0.11.1"
+candle-nn = "0.11.1"
+candle-transformers = "0.11.1"
+chrono = { version = "0.4.46", default-features = false, features = ["std", "clock", "serde"] }
+chrono-tz = "0.10.4"
+clap = { version = "4.6.10", features = ["derive"] }
+image = { version = "0.25.10", default-features = false, features = ["jpeg", "png", "webp", "gif", "tiff", "bmp"] }
+image_hasher = "4.0.2"
+open = "5.4.5"
+regex = "1.13.2"
+reverse_geocoder = "4.1.1"
+rusqlite = { version = "0.44.0", features = ["bundled"] }
+rust-embed = { version = "8.14.0", features = ["mime-guess"] }
+serde = { version = "1.0.230", features = ["derive"] }
+serde_json = "1.0.158"
+sha2 = "0.11.3"
+thiserror = "2.0.29"
+tokenizers = { version = "1.0.1", default-features = false, features = ["serialize", "convert", "unigram", "normalizers", "regex"] }
+tokio = { version = "1.55.1", features = ["rt-multi-thread", "macros", "net", "signal", "sync"] }
+toml = "1.2.3"
+tower = { version = "0.5.3", features = ["util"] }
+tower-http = { version = "0.7.1", features = ["fs"] }
+walkdir = "3.1.1"
+zip = { version = "9.10.1", default-features = false, features = ["deflate", "deflate64"] }
+
+[dev-dependencies]
+assert_cmd = "2.2.2"
+http-body-util = "0.1.5"
+tempfile = "3.27.0"
+
+[lints.rust]
+unsafe_code = "forbid"
+
+[lints.clippy]
+pedantic = { level = "warn", priority = -1 }
+
+[profile.release]
+lto = true
+strip = true

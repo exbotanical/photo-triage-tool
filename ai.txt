@@ -1,0 +1,13 @@
+# ai.txt: reservation of rights for AI Training Use and Assistive Use
+# (No Closed Training Overlay License, Version 1.0, Sections 4 and 5;
+# Article 4(3) of Directive (EU) 2019/790).
+#
+# Automated collection for AI training is not permitted, because a crawler
+# cannot verify that the resulting model will be an Open Model released
+# under the terms of Section 4.3.
+# AI Training Use for a Closed AI System requires the Licensor's prior
+# written consent.
+# Assistive Use of this Work with any machine-learning model is prohibited.
+
+User-Agent: *
+Disallow: /

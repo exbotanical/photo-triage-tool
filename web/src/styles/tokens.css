@@ -1,0 +1,20 @@
+/* SPDX-License-Identifier: MIT */
+/* License-Overlay: NCTO-1.0 */
+
+:root {
+  color-scheme: light dark;
+  --bg: light-dark(oklch(0.97 0.006 250), oklch(0.18 0.01 250));
+  --surface: light-dark(oklch(0.995 0.003 250), oklch(0.22 0.012 250));
+  --surface-2: light-dark(oklch(0.94 0.008 250), oklch(0.27 0.014 250));
+  --line: light-dark(oklch(0.87 0.01 250), oklch(0.35 0.014 250));
+  --text: light-dark(oklch(0.24 0.02 250), oklch(0.94 0.01 250));
+  --text-2: light-dark(oklch(0.45 0.02 250), oklch(0.76 0.015 250));
+  --accent: light-dark(oklch(0.52 0.15 250), oklch(0.72 0.13 245));
+  --accent-text: light-dark(oklch(0.99 0.005 250), oklch(0.18 0.01 250));
+  --focus: light-dark(oklch(0.55 0.18 250), oklch(0.8 0.12 245));
+  --keeper: light-dark(oklch(0.55 0.15 150), oklch(0.75 0.15 150));
+  --quarantine: light-dark(oklch(0.52 0.19 27), oklch(0.7 0.17 25));
+  --banner-bg: light-dark(oklch(0.93 0.05 30), oklch(0.3 0.07 30));
+  --banner-text: light-dark(oklch(0.38 0.14 30), oklch(0.9 0.05 40));
+  --shadow: light-dark(oklch(0.3 0.02 250 / 0.12), oklch(0 0 0 / 0.4));
+}
